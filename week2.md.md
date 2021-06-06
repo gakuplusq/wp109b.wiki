@@ -6,4 +6,12 @@ Example
 
 ```
 ## [The src Attribute](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_img_src)
+Example
+```html
+<img src="img_girl.jpg">
+```
 ## [The alt Attribute](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_alt)
+Example
+```html
+<img src="img_girl.jpg" alt="Girl with a jacket">
+```
