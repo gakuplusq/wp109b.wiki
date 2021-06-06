@@ -37,7 +37,7 @@ Example
 <p>This is some other text.</p>
 <hr>
 ```
-## []()
+## [HTML Line Breaks](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_paragraphs)
 Example
 ```html
 
