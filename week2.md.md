@@ -15,3 +15,13 @@ Example
 ```html
 <img src="img_girl.jpg" alt="Girl with a jacket">
 ```
+## [The title Attribute](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_title)
+Example
+```html
+<p title="I'm a tooltip">This is a paragraph.</p>
+```
+## []()
+Example
+```html
+
+```
