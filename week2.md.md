@@ -26,6 +26,22 @@ Example
 ```html
 <h1 style="font-size:60px;">Heading 1</h1>
 ```
+# [HTML Paragraphs](https://www.w3schools.com/html/html_paragraphs.asp)
+## [HTML Horizontal Rules](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_headings_hr)
+Example
+```html
+<h1>This is heading 1</h1>
+<p>This is some text.</p>
+<hr>
+<h2>This is heading 2</h2>
+<p>This is some other text.</p>
+<hr>
+```
+## []()
+Example
+```html
+
+```
 ## []()
 Example
 ```html
