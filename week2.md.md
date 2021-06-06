@@ -21,10 +21,10 @@ Example
 <p title="I'm a tooltip">This is a paragraph.</p>
 ```
 # [HTML Headings](https://www.w3schools.com/html/html_headings.asp)
-## []()
+## [Bigger Headings](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_headings_size)
 Example
 ```html
-
+<h1 style="font-size:60px;">Heading 1</h1>
 ```
 ## []()
 Example
