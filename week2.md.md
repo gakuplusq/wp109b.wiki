@@ -20,6 +20,12 @@ Example
 ```html
 <p title="I'm a tooltip">This is a paragraph.</p>
 ```
+#[HTML Headings](https://www.w3schools.com/html/html_headings.asp)
+## []()
+Example
+```html
+
+```
 ## []()
 Example
 ```html
