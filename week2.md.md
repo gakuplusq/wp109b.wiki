@@ -32,15 +32,15 @@ Example
 ```html
 <h1>This is heading 1</h1>
 <p>This is some text.</p>
-<hr>
+<hr/>
 <h2>This is heading 2</h2>
 <p>This is some other text.</p>
-<hr>
+<hr/>
 ```
 ## [HTML Line Breaks](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_paragraphs)
 Example
 ```html
-<p>This is<br>a paragraph<br>with line breaks.</p>
+<p>This is<br/>a paragraph<br/>with line breaks.</p>
 ```
 ## []()
 Example
