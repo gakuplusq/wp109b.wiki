@@ -1,4 +1,4 @@
-# [HTML Attributes](html_attributes.asp)
+# [HTML Attributes](https://www.w3schools.com/html/html_attributes.asp)
 <p><a href="https://www.w3schools.com/html/tryit.asp?filename=tryhtml_attributes_link">The href Attribute</a><p>
 example:
 ```
