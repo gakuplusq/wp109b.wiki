@@ -40,7 +40,7 @@ Example
 ## [HTML Line Breaks](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_paragraphs)
 Example
 ```html
-
+<p>This is<br>a paragraph<br>with line breaks.</p>
 ```
 ## []()
 Example
