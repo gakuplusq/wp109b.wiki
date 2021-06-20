@@ -53,27 +53,29 @@ Example
 </body>
 </html>
 ```
-## []()
+## [CSS Background Color](https://www.w3schools.com/css/tryit.asp?filename=trycss_color_background)
 Example
 ```html
-
+<h1 style="background-color:DodgerBlue;">Hello World</h1>
+<p style="background-color:Tomato;">Lorem ipsum...</p>
+</html>
+```
+## [CSS Text Color](https://www.w3schools.com/css/tryit.asp?filename=trycss_color_text)
+Example
+```html
+<h1 style="color:Tomato;">Hello World</h1>
+<p style="color:DodgerBlue;">Lorem ipsum...</p>
+<p style="color:MediumSeaGreen;">Ut wisi enim...</p>
+```
+## [CSS Border Color](https://www.w3schools.com/css/tryit.asp?filename=trycss_color_border)
+Example
+```html
+<h1 style="border:2px solid Tomato;">Hello World</h1>
+<h1 style="border:2px solid DodgerBlue;">Hello World</h1>
+<h1 style="border:2px solid Violet;">Hello World</h1>
 ```
 ## []()
 Example
 ```html
 
 ```
- 
-## []()
-Example
-```html
-
-```
- 
-## []()
-Example
-```html
-
-```
- 
-
