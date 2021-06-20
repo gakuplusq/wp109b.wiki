@@ -74,6 +74,12 @@ Example
 <h1 style="border:2px solid DodgerBlue;">Hello World</h1>
 <h1 style="border:2px solid Violet;">Hello World</h1>
 ```
+# [CSS Icons](https://www.w3schools.com/css/css_icons.asp)
+## [Add Icons]()
+Example
+```html
+
+```
 ## []()
 Example
 ```html
