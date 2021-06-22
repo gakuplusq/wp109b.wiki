@@ -28,13 +28,17 @@ div ~ p {
 }
 ```
 # [CSS Overflow](https://www.w3schools.com/css/css_overflow.asp)
-## []()
+## [overflow: hidden](https://www.w3schools.com/css/tryit.asp?filename=trycss_overflow_hidden)
 Example
 ```html
-
+div {
+  overflow: hidden;
+}
 ```
-## []()
+## [overflow: auto](https://www.w3schools.com/css/tryit.asp?filename=trycss_overflow_auto)
 Example
 ```html
-
+div {
+  overflow: auto;
+}
 ```
