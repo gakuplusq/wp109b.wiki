@@ -9,7 +9,7 @@ Example
 document.getElementById("demo").innerHTML = "Hello JavaScript";
 ```
 # [Using console.log()]
-Example(https://www.w3schools.com/js/tryit.asp?filename=tryjs_output_console)
+[Example](https://www.w3schools.com/js/tryit.asp?filename=tryjs_output_console)
 ```html
 <!DOCTYPE html>
 <html>
