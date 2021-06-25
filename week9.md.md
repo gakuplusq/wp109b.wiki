@@ -27,3 +27,6 @@ function f5(f,a) { return f(a,5); }
 f5 ( sub (f) , 8 (a) )
 等於 return sub (f) ( 8 (a) , 5)
 ```
+## 輸出字元 console.log
+=後沒有空格 console.log("max(9,5)="+m);  
+=後有一個空格 console.log("max(9,5)=",m);  
