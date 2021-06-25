@@ -27,4 +27,10 @@ Example
 const cars = ["Saab", "Volvo", "BMW"];
 ```
 ## Tools
-
+### 取出陣列  
+for(var o of a) {  
+(var o of a)是指o的值等於a的值  
+### 多一個空格   
+console.log("o=",o); }  
+### 取消空格  
+console.log("o=%s",o); }  
