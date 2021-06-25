@@ -8,8 +8,8 @@ Example
 ```html
 document.getElementById("demo").innerHTML = "Hello JavaScript";
 ```
-# [Using console.log()](https://www.w3schools.com/js/tryit.asp?filename=tryjs_output_console)
-Example
+# [Using console.log()]
+Example(https://www.w3schools.com/js/tryit.asp?filename=tryjs_output_console)
 ```html
 <!DOCTYPE html>
 <html>
