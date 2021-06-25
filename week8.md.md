@@ -38,3 +38,15 @@ console.log("o=%s",o); }
 a.push( '\t'+(i*j) )  
 ### 輸出
 console.log(a.join(' ')  
+### 加入符號  
+a.join('(特殊符號)')  
+### 從最尾端移出陣列  
+a.pop()  
+### 最前端移出  
+a.shift()  
+### 順序調換
+a.reverse()  
+### 取出第二個到第四個之前
+a.slice(2,4) [4,3]  
+### 陣列排序小到大
+a.sort()  
