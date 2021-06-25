@@ -1,1 +1,29 @@
-編制中
+## 網頁上要打 <script>內容</script>
+### 二維陣列
+var a=[ [1,6,2] , [5,3,6] ];  
+### 取得陣列長度
+a.length;  
+### 取得第一行第幾項
+a[1].length;  
+## 函數
+### 匿名函數
+```
+將函數直接指定給變數 var add = function (a,b) { return a+b; }
+function後沒有函數名稱
+```
+### 數字與陣列 function modify(num,array)
+```
+{ num=num+1; array[0]=array[0]+1; }
+var n=3 , a=[0,1,2]
+modify (n,a)
+console.log("n=" ,n ,"a=" ,a);
+n=3 a= [ 1, 1, 2]
+```
+### 回傳函數
+```
+function sub(a,b) { return a-b; }
+執行a-b
+function f5(f,a) { return f(a,5); }
+f5 ( sub (f) , 8 (a) )
+等於 return sub (f) ( 8 (a) , 5)
+```
