@@ -8,8 +8,8 @@ Example
 ```html
 document.getElementById("demo").innerHTML = "Hello JavaScript";
 ```
-# [Using console.log()]
-[Example](https://www.w3schools.com/js/tryit.asp?filename=tryjs_output_console)
+# [Using console.log()](https://www.w3schools.com/js/tryit.asp?filename=tryjs_output_console)
+Example
 ```html
 <!DOCTYPE html>
 <html>
@@ -20,3 +20,6 @@ console.log(5 + 6);
 </body>
 </html>
 ```
+# [Syntax](https://www.w3schools.com/js/js_syntax.asp)
+以deno和vscode做練習  
+邏輯與C類似  
