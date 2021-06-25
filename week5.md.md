@@ -5,5 +5,6 @@ JavaScript 不須宣告變數型態
 # [JavaScript Introduction](https://www.w3schools.com/js/js_intro.asp)
 ## [Change HTML Content]()
 ```html
-
+Example:
+document.getElementById("demo").innerHTML = "Hello JavaScript";
 ```
