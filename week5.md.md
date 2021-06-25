@@ -21,5 +21,7 @@ console.log(5 + 6);
 </html>
 ```
 # [Syntax](https://www.w3schools.com/js/js_syntax.asp)
+```
 以deno和vscode做練習  
 邏輯與C類似  
+```
