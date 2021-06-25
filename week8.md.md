@@ -5,7 +5,7 @@
 特殊字元console.log('+','-','*');
 ```
 # [JavaScript Strings](https://www.w3schools.com/js/js_strings.asp)
-## RUle
+## Rule
 ### count rule
 ```
 未加" "視為數字
@@ -34,3 +34,7 @@ for(var o of a) {
 console.log("o=",o); }  
 ### 取消空格  
 console.log("o=%s",o); }  
+### 輸入
+a.push( '\t'+(i*j) )  
+### 輸出
+console.log(a.join(' ')  
