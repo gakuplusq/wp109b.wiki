@@ -4,7 +4,7 @@ JavaScript 對於任何使用者而言都是免費的
 JavaScript 不須宣告變數型態  
 # [JavaScript Introduction](https://www.w3schools.com/js/js_intro.asp)
 ## [Change HTML Content]()
+Example
 ```html
-Example:
 document.getElementById("demo").innerHTML = "Hello JavaScript";
 ```
