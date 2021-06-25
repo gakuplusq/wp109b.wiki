@@ -21,3 +21,10 @@ x="1"+"2" -->x="12"
 連接字串x.concat(y)
 ```
 # [JavaScript Arrays](https://www.w3schools.com/js/js_arrays.asp)
+## [Create](https://www.w3schools.com/js/tryit.asp?filename=tryjs_array)
+Example
+```html
+const cars = ["Saab", "Volvo", "BMW"];
+```
+## Tools
+
