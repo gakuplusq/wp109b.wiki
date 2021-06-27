@@ -24,5 +24,8 @@ window.location.assign()
 ``` 
 history.back() : 返回上一頁
 history.forward() : 去到下一頁(如果沒有就會return define)
-
 ```
+## [Popup Boxes](https://www.w3schools.com/js/js_popup.asp)
+### [Alert](https://www.w3schools.com/js/tryit.asp?filename=tryjs_alert)
+### [Confirm](https://www.w3schools.com/js/tryit.asp?filename=tryjs_confirm)
+### [Prompt](https://www.w3schools.com/js/tryit.asp?filename=tryjs_prompt)
