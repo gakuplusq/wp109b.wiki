@@ -21,3 +21,8 @@ window.location.pathname
 window.location.protocol  
 window.location.assign()  
 ## Window History
+``` 
+history.back() : 返回上一頁
+history.forward() : 去到下一頁(如果沒有就會return define)
+
+```
