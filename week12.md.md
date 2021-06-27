@@ -5,3 +5,11 @@ let w = window.innerWidth;
 let h = window.innerHeight;
 
 ```
+## Window Screen
+### object 
+screen.width  
+screen.height  
+screen.availWidth  
+screen.availHeight  
+screen.colorDepth  
+screen.pixelDepth  
